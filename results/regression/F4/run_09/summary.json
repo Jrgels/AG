@@ -1,0 +1,12 @@
+{
+    "run": 9,
+    "seed": 50,
+    "function_set": "F4",
+    "best_fitness": 36.974429732027914,
+    "best_mse": 36.974429732027914,
+    "best_penalty": 0.0,
+    "best_size": 133,
+    "best_depth": 18,
+    "best_generation": 199,
+    "best_expression": "(exp(sqrt(((exp(cos((x mul -2.4285))) sub (-4.6453 pow cos(sin(((x mul exp(abs((exp(2.0) add (exp((2.0 div cos(exp(-1.0)))) sub x))))) div log((x mul -2.4285))))))) div cos(sqrt((-2.4285 div (-2.4285 div (x mul exp(abs(((-2.4285 div (exp(abs(-4.6453)) mul 1.0)) add (2.0 pow x)))))))))))) add (exp(abs(((-2.4285 div x) add 2.0))) mul sqrt(sqrt((sqrt((log(((x mul abs(exp(abs((((-4.8494 add (1.0 sub (x div x))) div -2.4285) add sin((-2.4285 div (-2.4285 div x)))))))) div sqrt(-2.4285))) pow abs(log((log((x sub exp(abs(((sin(2.0) div -2.4285) add sin(-1.0)))))) mul abs(((cos((x mul -2.4285)) div (exp(x) mul sqrt(sin(-2.4285)))) add exp(abs(((sin((x mul -2.4285)) div -4.6453) add sin(-2.4285))))))))))) pow -4.6453)))))"
+}

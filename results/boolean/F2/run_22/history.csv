@@ -1,0 +1,3 @@
+generation,best_fitness,mean_fitness,best_errors,mean_errors,best_size,mean_size,best_depth,mean_depth,best_expression
+0,0.25,0.505625,2,4.045,13,10.755,3,2.555,(((not B) xor (not A)) and ((C or 0) and (B or C)))
+1,0.0,0.495625,0,3.965,8,11.71,5,3.035,(not (not (A xor (C xor (not B)))))

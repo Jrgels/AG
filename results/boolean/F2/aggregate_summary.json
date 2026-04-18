@@ -1,0 +1,38 @@
+{
+    "problem": "boolean",
+    "function_set": "F2",
+    "runs": 3,
+    "output_dir": "results/boolean/F2",
+    "run_summaries": [
+        {
+            "run": 1,
+            "seed": 42,
+            "function_set": "F2",
+            "best_fitness": null,
+            "best_size": null,
+            "best_depth": null,
+            "best_expression": null,
+            "status": "pending_gp_implementation"
+        },
+        {
+            "run": 2,
+            "seed": 43,
+            "function_set": "F2",
+            "best_fitness": null,
+            "best_size": null,
+            "best_depth": null,
+            "best_expression": null,
+            "status": "pending_gp_implementation"
+        },
+        {
+            "run": 3,
+            "seed": 44,
+            "function_set": "F2",
+            "best_fitness": null,
+            "best_size": null,
+            "best_depth": null,
+            "best_expression": null,
+            "status": "pending_gp_implementation"
+        }
+    ]
+}

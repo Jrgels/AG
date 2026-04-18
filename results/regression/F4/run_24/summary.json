@@ -1,0 +1,12 @@
+{
+    "run": 24,
+    "seed": 65,
+    "function_set": "F4",
+    "best_fitness": 9.454852957269544,
+    "best_mse": 9.454852957269544,
+    "best_penalty": 0.0,
+    "best_size": 202,
+    "best_depth": 18,
+    "best_generation": 200,
+    "best_expression": "(((((((((sin((sin((exp(cos(x)) add ((-1.0 sub x) sub x))) add ((-1.0 pow 1.0) add exp(exp(((-1.0 add (cos(3.202) sub x)) sub sin((-1.0 sub x)))))))) pow -1.0) add exp(abs(sqrt(log(sin((-1.0 sub x))))))) add sin((sin((sin((abs((exp(cos(x)) add ((-1.0 sub x) sub x))) add x)) pow (-1.0 sub x))) add (-1.0 add (exp(exp(exp(((-1.0 add cos(sqrt(x))) sub x)))) add (-1.0 sub x)))))) add exp(sin((exp(cos(sqrt(exp(exp((-1.0 add (-1.0 sub x))))))) add (-1.0 sub x))))) add sin((sin((sin((abs(cos(x)) add ((-1.0 sub -1.0) add exp(x)))) pow -1.0)) add ((sqrt((exp(sin((exp(-1.0) add (cos(x) sub x)))) add (-1.0 sub x))) pow 1.0) add (exp((-1.0 add (cos(3.202) sub cos(sin((abs(-1.0) add (-1.0 sub 1.0))))))) add (-1.0 sub x)))))) add exp(sin((exp(exp(abs((-1.0 sub exp(abs(sqrt(log(sin((-1.0 sub x)))))))))) add -1.0)))) add exp(exp(cos(sqrt((-1.0 add (cos(sqrt(abs(((exp(((-1.0 add (-1.0 sub x)) sub x)) sub x) sub x)))) sub x))))))) add -4.4764) add exp(exp(sin((exp(cos(sqrt(x))) add (-1.0 sub x))))))"
+}

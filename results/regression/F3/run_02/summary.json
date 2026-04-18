@@ -1,0 +1,12 @@
+{
+    "run": 2,
+    "seed": 43,
+    "function_set": "F3",
+    "best_fitness": 8.75056074281569,
+    "best_mse": 8.75056074281569,
+    "best_penalty": 0.0,
+    "best_size": 348,
+    "best_depth": 18,
+    "best_generation": 200,
+    "best_expression": "(((((sin(((-1.0 div ((((-1.0 div -1.0) sub log(x)) sub sin(log(-1.0))) sub abs(-1.0))) add ((abs((x sub abs(-1.0))) div (-3.9555 sub abs(abs(4.1706)))) sub x))) mul sqrt((((((((abs(-1.0) sub sin(((-1.0 div (-3.9555 sub abs(-1.0))) add (sin((2.0 mul 1.0)) sub x)))) sub -3.9555) mul (-3.9555 sub 2.0)) sub sin((cos(sin((2.0 mul 1.0))) mul ((-3.9555 sub (-3.9555 sub sin(sin(-1.0)))) div -1.0)))) sub abs((log((abs(cos((1.0 sub x))) div abs((-3.9555 sub abs(4.1706))))) sub (abs(((log(-1.0) sub x) sub x)) add ((2.0 sub (-3.9555 sub (-1.0 div -1.0))) add (abs(-1.0) sub ((-1.0 div (2.0 sub abs(-1.0))) add (log(1.0) sub x)))))))) sub x) sub -1.0))) sub (1.0 sub sin((((x sub abs(4.1706)) div (-3.9555 sub abs(4.1706))) add (1.0 sub x))))) sub abs((-3.9555 sub 2.0))) sub -4.6203) add (abs((abs((abs(4.1706) add (-1.0 add (abs((abs(((abs((-3.9555 sub 1.0)) sub sin(-1.0)) sub 2.0)) add 4.1706)) div sqrt((abs(-1.0) sub ((-1.0 div (-3.9555 sub abs(sqrt(((1.0 sub -3.9555) sub x))))) add (log(-1.0) sub x)))))))) add ((((((1.0 sub sin(((-1.0 div (x sub abs(4.1706))) add ((-3.9555 sub 2.0) sub x)))) mul (log(log(x)) sub (-1.0 sub -3.9555))) sub sin((cos(sin(2.2823)) mul ((-3.9555 sub (-1.0 div -1.0)) div (abs((x sub abs(-1.0))) div (-3.9555 sub abs(abs(4.1706)))))))) sub abs(2.0)) sub -4.6203) add (abs((((sqrt(2.7729) sub -1.0) add abs((log((-1.0 div abs(1.0))) sub (abs((-3.9555 sub (sqrt(2.7729) sub -1.0))) add ((((-1.0 div -1.0) sub log(x)) sub sin((2.0 mul 2.0))) add (abs((2.0 sub abs(-1.0))) sub ((-1.0 div (2.0 sub abs(-1.0))) add (log(1.0) sub x)))))))) add 4.1706)) div sqrt((abs(-1.0) sub ((-1.0 div ((-3.9555 sub 2.0) sub abs(sin(abs((-3.9555 sub -1.0)))))) add (-1.0 sub x)))))))) div sqrt((abs(-1.0) sub ((-1.0 div ((((((1.0 sub abs(sqrt(abs(1.0)))) mul sqrt(4.5867)) sub x) add abs((-3.9555 sub 2.0))) sub -1.0) sub abs((1.0 sub 3.146)))) add (log(-1.0) sub x))))))"
+}

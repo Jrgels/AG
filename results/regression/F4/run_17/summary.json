@@ -1,0 +1,12 @@
+{
+    "run": 17,
+    "seed": 58,
+    "function_set": "F4",
+    "best_fitness": 15.162868180174229,
+    "best_mse": 15.162868180174229,
+    "best_penalty": 0.0,
+    "best_size": 294,
+    "best_depth": 18,
+    "best_generation": 200,
+    "best_expression": "((exp(((2.0 add abs((cos((abs(((4.1141 sub log(cos((((4.7983 sub x) sub abs(x)) add exp(exp((4.2855 sub x))))))) add (2.0 sub (x pow sqrt(log((2.0 add 2.4221))))))) div sqrt(x))) add ((2.4221 sub sin(sin(x))) div (4.3066 sub sin(exp(1.0))))))) sub sqrt(x))) add abs(((sqrt(abs((cos(x) add ((2.4221 sub abs((cos(x) add ((2.4221 sub sin(-2.3529)) div (4.3066 sub (x add -1.0)))))) div (4.3066 sub (x add -1.0)))))) pow (abs(((4.1141 sub log(cos(((x sub abs(x)) add exp(exp((4.2855 sub x))))))) add (2.0 sub (log(cos((sin(log(cos(abs(abs(-1.0))))) div (x add -1.0)))) pow sqrt(log((2.0 add log(sqrt((2.4221 sub sin(sin(x)))))))))))) div x)) add (exp(((-0.8378 sub 4.3066) div x)) div (2.4221 sub sin((exp(x) pow sin((abs(exp(sin((cos(sqrt(x)) add abs(3.2454))))) div ((exp((x div 2.0)) div (2.4221 sub 4.2855)) mul (abs(-1.0) sub (cos(sqrt(x)) add abs(3.2454))))))))))))) add ((log((sin((2.0 add log(sqrt(abs((cos(x) add (2.4221 sub 4.2855))))))) add log(sqrt(sqrt(abs((cos(x) add ((2.4221 sub abs((cos(x) add ((2.4221 sub sin(-2.3529)) div (4.3066 sub sin(-2.3529)))))) div (4.3066 sub (x add -1.0)))))))))) sub (abs((((4.3066 sub x) sub log(cos((abs(exp(exp(x))) div ((x div x) mul exp(((sin(-3.6784) add exp((cos(1.0) div exp(-0.6044)))) sub x))))))) add (sqrt(log((((x sub abs(x)) add log(sqrt(x))) add log(-1.0)))) sub (1.0 pow (((sqrt(x) sub (2.0 add ((2.4221 sub sin(sin(x))) div (4.3066 sub sin(exp(2.0)))))) pow 4.7983) mul sin((2.0 add log(sqrt(abs((cos(x) add (2.4221 sub 4.2855)))))))))))) div x)) div (x sub abs(x))))"
+}

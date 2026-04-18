@@ -1,0 +1,4 @@
+generation,best_fitness,mean_fitness,best_errors,mean_errors,best_size,mean_size,best_depth,mean_depth,best_expression
+0,0.25,0.5,2,4.0,44,10.49,5,2.58,(((((B and A) or (not B)) xor (not (B or 0))) or (not ((B xor 0) or (A or 0)))) or ((((0 and 1) xor (0 and B)) or ((A or B) xor (1 xor A))) xor (not ((not C) xor (1 xor B)))))
+1,0.125,0.485,1,3.88,30,10.45,4,2.745,((((C or 1) and (B or B)) and ((not C) and (0 xor 1))) or (((A or A) xor (C xor 1)) xor ((B xor 0) or (B or 0))))
+2,0.0,0.4775,0,3.82,30,14.225,4,3.375,((((C or 1) and (B or B)) and ((not C) and (0 xor A))) or (((A or A) xor (C xor 1)) xor ((B xor 0) or (B or 0))))

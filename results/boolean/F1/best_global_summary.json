@@ -1,0 +1,11 @@
+{
+    "run": 24,
+    "seed": 65,
+    "best_fitness": 0.0,
+    "best_errors": 0,
+    "best_correct": 8,
+    "best_size": 55,
+    "best_depth": 13,
+    "best_generation": 49,
+    "best_expression": "((not ((((A and C) or 0) or (B or A)) or C)) or (((B and A) or ((B and C) or (A and C))) and (not ((A and C) and (C and (B and (A and (((0 or A) or 0) or (((not ((B or A) or C)) or ((not C) or 0)) or C)))))))))"
+}

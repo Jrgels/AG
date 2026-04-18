@@ -1,0 +1,12 @@
+{
+    "run": 25,
+    "seed": 66,
+    "function_set": "F4",
+    "best_fitness": 26.768373699412525,
+    "best_mse": 26.768373699412525,
+    "best_penalty": 0.0,
+    "best_size": 171,
+    "best_depth": 18,
+    "best_generation": 192,
+    "best_expression": "(abs(((1.1439 sub ((abs(1.1439) add abs(((1.0 sub -2.5525) add 2.0))) div x)) add (-1.0 add sqrt(((sqrt(abs((((((((1.0 add x) sub x) sub 2.0) sub x) add ((((exp(x) add exp((1.1439 sub 1.1439))) add sin(-2.5525)) sub ((sin(1.0) add sin(x)) sub (cos(2.0) div exp(-1.0)))) sub 2.0)) sub ((sqrt((((exp(x) add abs(1.0)) div 2.0) pow x)) sub -2.5525) add (-2.5525 div sin(x)))) add (log((sqrt(2.0) sub 4.4956)) add ((abs((sin(-2.5525) sub -2.5525)) sub -2.5525) sub (((exp(1.0) add (((1.1439 sub 1.1439) add x) sub x)) add abs(2.0)) div sqrt(x))))))) add ((((log(sqrt(exp((log(exp(exp(2.0))) pow x)))) pow 2.0) add -1.0) sub (cos((log(exp(log(exp((x sub -2.5525))))) pow x)) pow -1.0)) add abs((((x sub -2.5525) sub (((exp(1.0) add exp((1.1439 sub 1.1439))) add abs(((2.0 add abs(sqrt(1.1439))) div (x sub -2.5525)))) div x)) add log(exp(exp((log(exp((x sub -2.5525))) pow x)))))))) div x))))) pow 2.0)"
+}

@@ -1,0 +1,12 @@
+{
+    "run": 12,
+    "seed": 53,
+    "function_set": "F4",
+    "best_fitness": 11.961603000720324,
+    "best_mse": 11.961603000720324,
+    "best_penalty": 0.0,
+    "best_size": 194,
+    "best_depth": 18,
+    "best_generation": 197,
+    "best_expression": "((((abs(-1.8988) add ((((abs((log((((log((((2.0 sub 0.9904) add (1.0 sub -1.0)) pow (2.0 div (-1.0 mul x)))) sub 1.0) add x) sub abs(1.0))) sub (x sub x))) add exp(abs(2.0))) sub (-1.0 add -4.0563)) pow sqrt(((-1.0 mul ((-1.3145 add -4.0563) add ((-1.3145 mul 1.3895) pow sqrt((-1.3145 pow -1.0))))) pow cos(1.3895)))) div sqrt((((-1.3145 mul 1.0) sub x) add cos(1.0))))) sub (((exp(1.0) pow 1.0) add (sin(x) sub 1.0)) pow exp(1.3895))) pow sqrt(((-1.0 mul (-1.0 mul (1.0 add (sqrt(((-1.0 mul (((-1.3145 mul 1.0) sub -1.3145) add cos((abs(1.0) mul 2.0)))) pow ((-1.3145 mul 1.0) sub x))) pow sqrt(((-1.3145 mul 1.0) sub 1.0)))))) pow cos(-1.3145)))) div sqrt((((-1.3145 mul 1.0) sub x) add cos(abs(((((abs(2.0) add ((((abs(-1.3145) add exp(2.0)) sub x) pow (-1.3145 sub x)) div sqrt(abs(2.0)))) sub (((-1.3145 mul 1.0) sub -1.0) add cos(cos(1.3895)))) pow sqrt(sqrt((((((log(1.0) div (2.0 mul -1.0)) div exp((-3.9136 mul -1.0))) mul exp((-3.9136 mul -1.0))) sub (log((((log(-1.0) sub 1.0) add x) sub 1.3895)) sub (x sub x))) add cos(1.3895))))) div 2.0))))))"
+}

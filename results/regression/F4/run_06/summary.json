@@ -1,0 +1,12 @@
+{
+    "run": 6,
+    "seed": 47,
+    "function_set": "F4",
+    "best_fitness": 18.53587275717718,
+    "best_mse": 18.53587275717718,
+    "best_penalty": 0.0,
+    "best_size": 201,
+    "best_depth": 18,
+    "best_generation": 200,
+    "best_expression": "(exp(((x sub 2.0) div x)) mul ((exp(2.0) sub ((((1.0 div exp((cos(exp(cos((((x pow 1.0) sub 2.0) div (-1.0 add 2.0))))) add ((x mul -1.0) div (-1.0 sub (1.0 sub (((2.0 pow 1.0) sub exp(2.0)) mul (((x sub (x sub -1.0)) sub 2.0) div 2.0)))))))) sub (-1.0 sub log((cos(2.0) mul ((cos((0.7403 add 2.0)) mul (cos(((abs(((1.0 mul -2.4712) sub (0.7403 add 2.0))) sub 2.0) div x)) mul (x mul -1.0))) mul 0.7403))))) sub (-1.0 sub log((cos(((x mul -1.0) div (exp(x) sub (1.0 sub (((2.0 pow 1.0) sub exp(2.0)) mul (((x sub (x sub -1.0)) sub 2.0) div 2.0)))))) mul (x mul -1.0))))) add ((exp(2.0) sub (((1.0 sub ((cos((0.7403 add 2.0)) mul (cos(((abs(((-1.0 div 2.0) sub 2.0)) sub 2.0) div x)) mul x)) mul sin(-1.0))) div (-1.0 sub (1.0 sub (((x pow 1.0) sub exp(2.0)) mul (-1.0 div 2.0))))) pow log((cos(((x mul -1.0) div (x sub (1.0 sub (((2.0 pow 1.0) sub exp(2.0)) mul (((x sub (x sub -1.0)) sub 2.0) div 2.0)))))) mul (x mul -1.0))))) sub (2.0 add 2.0)))) sub cos((exp(abs(1.0)) sub (1.0 add x)))))"
+}

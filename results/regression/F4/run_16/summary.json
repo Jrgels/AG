@@ -1,0 +1,12 @@
+{
+    "run": 16,
+    "seed": 57,
+    "function_set": "F4",
+    "best_fitness": 31.33987772741409,
+    "best_mse": 31.33987772741409,
+    "best_penalty": 0.0,
+    "best_size": 213,
+    "best_depth": 18,
+    "best_generation": 199,
+    "best_expression": "((((sqrt((abs(abs(sin((abs(x) div (((abs(exp((2.0 div abs((x add -1.0))))) div x) div (((cos((x add 1.0)) add exp(x)) sub (-1.4038 mul 4.7838)) sub -1.0)) add 1.0))))) add ((sqrt(sin((((((x sub 1.0) div x) add x) add cos(x)) add (abs(sin((cos(x) add -4.8005))) sub -1.0)))) add ((cos(x) add exp((2.0 div abs(((abs((x add 1.0)) div sin(2.0)) add 1.0))))) add sin(2.0))) add (((((cos((x add 1.0)) add exp((2.0 div abs(x)))) sub (-1.0 div (2.0 div abs(x)))) add (x add 1.0)) add x) sub (-1.0 div sqrt((x add exp((2.0 div abs((x add -1.0))))))))))) add (abs(exp((2.0 div abs((x add -1.0))))) div abs((x add 1.0)))) add exp((2.0 div abs(x)))) mul sqrt(((x sub (abs(sin((sqrt(((sin(1.0) add (x add 1.0)) add x)) div (1.0 sub sqrt((x div (abs(sin((sqrt(1.0) div (x sub -1.4038)))) sub -1.0))))))) sub -1.0)) div ((x div (abs(sin((sin((((((x sub 1.0) div x) add x) add cos(((x mul 4.7838) sub 1.0))) add (-1.4038 sub -1.0))) div (x sub -1.4038)))) sub -1.0)) add log(2.0))))) div abs(cos(cos(exp((2.0 div abs(exp((2.0 div abs((x add -1.0)))))))))))"
+}

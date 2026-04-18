@@ -1,0 +1,12 @@
+{
+    "run": 5,
+    "seed": 46,
+    "function_set": "F4",
+    "best_fitness": 25.9179360438832,
+    "best_mse": 25.9179360438832,
+    "best_penalty": 0.0,
+    "best_size": 259,
+    "best_depth": 18,
+    "best_generation": 197,
+    "best_expression": "(sqrt(log((((exp(sqrt(sqrt((exp(sqrt(((exp(x) sub (2.0 mul (-1.0 sub (2.0 mul -1.0)))) sub log((((x sub x) sub ((-1.0 sub x) sub abs(2.0))) sub log(-1.0)))))) sub ((-1.0 sub x) sub (exp(x) sub (2.0 mul (-1.0 sub (2.0 mul -1.0))))))))) add (log(log(log(exp(((exp(x) sub (2.0 mul log((-1.0 sub x)))) sub log(x)))))) add exp(sqrt(log((-1.0 sub x)))))) sub exp(log(log(sqrt((1.0 mul exp(-1.0))))))) add (log(log((exp(sqrt(log(log((-1.0 sub x))))) sub (-1.0 sub 2.0)))) add (exp(sqrt(((-1.0 sub (2.0 mul -1.0)) sub log(log((-1.0 sub x)))))) sub exp(sqrt(((exp(x) sub (2.0 mul log((-1.0 sub x)))) sub log(x))))))))) add ((exp(sqrt(sqrt((exp(sqrt(log(log(((-1.0 sub x) sub log((-1.0 sub x))))))) sub log((2.0 add x)))))) add (log(log((exp(sqrt(sqrt((exp((sin(0.6246) add log((-2.6796 pow (exp((2.0 add x)) div x))))) sub log((-1.0 sub x)))))) add (log(log(log(((-1.0 sub (2.0 mul -1.0)) sub log((-1.0 sub x)))))) add exp(sqrt(log(log((-1.0 sub x))))))))) add (log(log((exp(sqrt(sqrt((exp((sin(0.6246) add log(((-1.0 div x) pow (-1.0 div x))))) sub log((-1.0 sub x)))))) add (log(log(log(((-1.0 sub (2.0 mul -1.0)) sub log((-1.0 sub x)))))) add exp(sqrt(log(log((-1.0 sub x))))))))) add (exp(sqrt(log((-1.0 sub x)))) sub log((-1.0 sub x)))))) sub log(((log((-1.0 sub x)) sub (2.0 mul -1.0)) sub 2.0))))"
+}

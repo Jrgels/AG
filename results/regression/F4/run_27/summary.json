@@ -1,0 +1,12 @@
+{
+    "run": 27,
+    "seed": 68,
+    "function_set": "F4",
+    "best_fitness": 3.2812462745102833,
+    "best_mse": 3.2812462745102833,
+    "best_penalty": 0.0,
+    "best_size": 281,
+    "best_depth": 18,
+    "best_generation": 200,
+    "best_expression": "((1.0 div log((abs((log(exp((((exp((1.0 add log(x))) div exp((exp(1.0) div 3.1959))) div (exp(((x div x) add x)) add (x sub (x sub exp((exp((1.0 add log(x))) div exp((x div 3.1959)))))))) add log(x)))) sub (3.1959 sub exp((1.0 div (exp((exp(2.0) div (exp((1.0 add log(x))) div x))) add x)))))) div exp((1.0 div (exp((exp(2.0) div (exp((1.0 add log(x))) div x))) add (cos(2.0) div x))))))) add (-1.0 add ((((exp((((exp(exp(log(2.0))) div exp((exp(log(2.0)) div x))) div (exp((((exp((x sub 1.0)) div 2.0) div (x add (1.0 sub exp(2.0)))) add x)) add (x sub 1.0))) add log((exp(log((sin(1.0) sub exp(1.0)))) add (x sub exp(1.0)))))) sub (3.8732 div 2.0)) add (abs((log(exp((((exp(exp(log(2.0))) div exp((exp(log(2.0)) div x))) div (2.0 add (x sub 1.0))) add log(x)))) sub -1.0)) div exp(sin((x div cos(cos(2.0))))))) sub (abs((1.0 add ((((exp((x sub 1.0)) div 2.0) div (x add (1.0 sub exp(2.0)))) div ((x div (2.0 add (x sub 1.0))) add log(x))) div x))) div 2.0)) add (abs((log(exp((((exp(2.0) div exp((exp(log(2.0)) div x))) div (exp(((cos(3.1959) div ((sin(x) add (exp(1.0) sub x)) add log(x))) add x)) add ((x sub 1.0) sub 1.0))) add log(((x div (x add (1.0 sub 2.0))) add x))))) sub (3.1959 sub sin(x)))) div exp((1.0 div (exp((exp(2.0) div (exp((exp(((cos(cos(2.0)) div 2.0) add (x sub 1.0))) add (x div x))) div x))) add x)))))))"
+}

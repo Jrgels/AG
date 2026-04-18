@@ -1,0 +1,12 @@
+{
+    "run": 27,
+    "seed": 68,
+    "function_set": "F3",
+    "best_fitness": 29.579576766759324,
+    "best_mse": 29.579576766759324,
+    "best_penalty": 0.0,
+    "best_size": 156,
+    "best_depth": 18,
+    "best_generation": 199,
+    "best_expression": "((sqrt(((((-4.3884 sub sin((x div ((sqrt(sin(1.0)) sub (sqrt((log(abs(-1.0)) sub (log(log(-1.0)) div (1.0 mul log((-3.9068 div 2.0)))))) div abs((-1.0 div (sqrt(-0.2704) div (log(4.1816) add log(-1.0))))))) sub (log(1.0) div sqrt(((-1.0 div x) sub -0.2704))))))) sub sin((x div (((-1.0 sub (-1.0 sub 2.0)) sub sqrt((1.0 div (x div -1.0)))) sub (sqrt((log(-1.0) sub -1.0)) div abs((sqrt(x) div (sqrt(-0.2704) div -0.2704)))))))) mul 4.1816) sub -4.5618)) div abs((abs((sqrt((sqrt((sin((sqrt(-0.2704) div (log(4.1816) add log(abs(2.0))))) sub (log(log(abs(-1.0))) div log(sqrt(x))))) div abs((1.0 div (sqrt(-0.2704) div (log(4.1816) add log(-1.0))))))) add x)) div -4.9899))) sub log((sin(x) add sqrt((sqrt((sqrt((-1.0 mul sqrt(sqrt(abs(2.0))))) mul abs(-1.0))) mul sqrt(sqrt((sqrt((sqrt(1.0) mul cos(-1.0))) mul sqrt((1.0 mul log((-3.9068 div 2.0))))))))))))"
+}

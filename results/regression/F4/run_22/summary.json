@@ -1,0 +1,12 @@
+{
+    "run": 22,
+    "seed": 63,
+    "function_set": "F4",
+    "best_fitness": 14.783542634515921,
+    "best_mse": 14.783542634515921,
+    "best_penalty": 0.0,
+    "best_size": 193,
+    "best_depth": 18,
+    "best_generation": 200,
+    "best_expression": "abs((((2.0 mul ((((x mul abs(exp(log((cos(abs(1.0)) div (cos((abs(x) mul abs(sin((x div -1.0))))) add log((cos((abs(-1.0) mul x)) div ((sqrt(2.0) add (x pow x)) add (x pow x)))))))))) add exp(exp(log(exp(exp(log((cos(x) div (sqrt(abs(2.0)) add (x pow x)))))))))) div (x div exp(log((cos((abs(x) mul 1.0)) div (sqrt(2.0) add (x pow x))))))) add cos((2.0 mul log((cos(((abs(1.0) mul x) mul cos((abs(1.0) mul x)))) div (-1.0 mul (sin(sqrt((sin(exp((x mul log(x)))) div -0.4851))) div 2.0)))))))) add (((((abs(1.0) mul sqrt(abs((sqrt(abs(x)) add ((sqrt(2.0) add (abs(x) pow x)) pow x))))) div (x div -1.0)) add sqrt(sqrt(abs(2.0)))) div ((2.0 mul ((log((cos((abs(1.0) mul (-1.0 mul 1.0))) div (1.634 add (2.1581 pow x)))) div (x div -1.0)) add 1.634)) add x)) add ((sqrt(exp(exp(abs(sin((x div -1.0)))))) div (x div -1.0)) add x))) add (2.0 mul abs(((1.0 div 1.634) add sqrt(((abs(sin(log((cos(abs(1.0)) div 1.0)))) mul 1.0) mul 2.1581)))))))"
+}

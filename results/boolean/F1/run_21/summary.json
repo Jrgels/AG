@@ -1,0 +1,12 @@
+{
+    "run": 21,
+    "seed": 62,
+    "function_set": "F1",
+    "best_fitness": 0.0,
+    "best_errors": 0,
+    "best_correct": 8,
+    "best_size": 92,
+    "best_depth": 15,
+    "best_generation": 35,
+    "best_expression": "((((1 and C) and 0) or (((((not 0) and (B and (not C))) or ((A or 0) and C)) or ((((((not (B or A)) and ((not B) and (not C))) and (not 0)) and 1) or ((A or 0) and B)) or (((B or A) or 0) and 0))) and ((not B) or (A and ((not ((not C) and 0)) and (not C)))))) or (((not A) and (B and (not (A and ((((A and ((((not (A and A)) or C) or C) or 1)) or A) and A) and A))))) and C))"
+}

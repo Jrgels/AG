@@ -1,0 +1,12 @@
+{
+    "run": 26,
+    "seed": 67,
+    "function_set": "F3",
+    "best_fitness": 22.555919484315584,
+    "best_mse": 22.555919484315584,
+    "best_penalty": 0.0,
+    "best_size": 258,
+    "best_depth": 18,
+    "best_generation": 199,
+    "best_expression": "abs(((((abs(((((((cos(((abs(x) div log(abs(x))) div abs(x))) add abs(log((1.0 sub abs(x))))) div x) add sqrt(abs((1.0 sub abs(x))))) add log(abs((sqrt(x) add log((1.0 sub abs(abs((1.0 sub abs(x)))))))))) sub log(abs(log((1.0 sub abs(x)))))) sub ((((((sqrt(log((1.0 sub abs(x)))) add log(abs(abs(1.0)))) sub log((cos((1.0 sub abs(x))) sub sqrt(1.0)))) add sqrt(((sqrt(x) add sqrt(x)) sub x))) add 2.0) add (1.0 sub abs(x))) sub log(((((1.0 add abs(1.0)) sub x) add 1.0) sub sqrt(1.0)))))) add abs(((((((1.0 add abs(log((abs(x) sub abs(abs(x)))))) div x) add sqrt(abs(log(((abs(x) sub x) sub (1.0 sub abs(x))))))) add log(abs(log((1.0 sub abs(x)))))) sub -4.4152) sub ((((((sqrt(x) add log(abs(2.5766))) sub log((1.0 sub abs(x)))) add (abs(x) sub abs(abs(x)))) add sqrt(cos(abs(x)))) add sqrt(sqrt(cos(abs(x))))) sub log(((sqrt(x) add sqrt(x)) sub x)))))) add sqrt(log((x sub (((sqrt(log(((((1.0 add abs(1.0)) sub x) add 1.0) sub abs(x)))) add log(abs(1.0))) sub log((cos((1.0 sub abs(x))) sub sqrt(1.0)))) add sqrt(((sqrt(x) add sqrt(x)) sub x))))))) add (1.0 sub abs(x))) sub (((sqrt(((1.0 sub (sqrt(abs(x)) mul (sqrt(1.0) mul 2.4926))) sub sqrt(x))) add abs(log(abs(log((1.0 sub abs(abs((1.0 sub abs(x)))))))))) div x) add log(1.0))))"
+}

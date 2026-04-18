@@ -1,0 +1,11 @@
+{
+    "run": 1,
+    "seed": 42,
+    "best_fitness": 0.0,
+    "best_errors": 0,
+    "best_correct": 8,
+    "best_size": 6,
+    "best_depth": 3,
+    "best_generation": 2,
+    "best_expression": "((not (A xor C)) xor B)"
+}

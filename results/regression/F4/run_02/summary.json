@@ -1,0 +1,12 @@
+{
+    "run": 2,
+    "seed": 43,
+    "function_set": "F4",
+    "best_fitness": 17.10601956042223,
+    "best_mse": 17.10601956042223,
+    "best_penalty": 0.0,
+    "best_size": 296,
+    "best_depth": 18,
+    "best_generation": 179,
+    "best_expression": "exp(sqrt(((abs(sin((cos((log((sqrt(3.422) pow ((2.0 add (2.0 sub x)) div -1.0))) sub -3.4007)) add sqrt((((exp(2.0) div sqrt((((2.0 div sqrt(-3.4007)) add (cos(exp(2.0)) div -3.4007)) sub sqrt(2.0)))) add 1.0) sub (sin(abs((2.0 mul x))) mul x)))))) div sqrt(((((exp(sqrt(((exp(2.0) div sqrt(((log(1.0) sub x) sub sqrt(2.0)))) add (log(abs(exp(3.422))) div 3.422)))) div (exp(2.0) div sqrt(x))) div log(-3.4007)) add exp(cos(log(-3.4007)))) sub (sin(exp(sqrt(((exp(2.0) div sqrt(((log(1.0) sub x) sub sqrt(2.0)))) add (log(abs(exp(3.422))) div 3.422))))) mul sqrt(((exp(2.0) div sqrt(cos(x))) add (log(abs(exp(log(exp(3.422))))) div 3.422))))))) add (exp(sqrt(((exp(2.0) div sqrt(((log(1.0) sub x) sub sqrt(2.0)))) add ((exp(sqrt(((exp(2.0) div sqrt(((log(1.0) sub x) sub sqrt(2.0)))) add (log(abs(exp(3.422))) div 3.422)))) div (exp(2.0) div sqrt(x))) div log(-3.4007))))) div sqrt(((exp(sqrt((log(1.0) sub x))) div log((exp(cos(log(-3.4007))) div sin((log(abs(exp(3.422))) div 3.422))))) add (exp(((log(sqrt(((-3.4007 div ((2.0 sub x) sub log(exp((1.0 mul -1.0))))) add ((log(3.422) div log(-3.4007)) add (cos(log(-3.4007)) div -3.4007))))) sub x) pow (sqrt(((exp(2.0) div sqrt(log(1.0))) add (log(cos(log(-3.4007))) div 3.422))) pow sin(x)))) div (exp(((sqrt(2.0) div ((1.0 sub x) sub cos(log(-3.4007)))) add (log((sqrt(((log(1.0) sub x) sub sqrt(2.0))) pow (log((sqrt(cos(x)) pow ((2.0 add 2.0) div -1.0))) div -1.0))) div (1.0 pow x)))) div log((exp(cos(log((sqrt(cos(x)) pow (-3.4007 div -1.0))))) div sin((exp(cos(log(cos(1.0)))) div abs(2.0)))))))))))))"
+}

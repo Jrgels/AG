@@ -1,0 +1,12 @@
+{
+    "run": 4,
+    "seed": 45,
+    "function_set": "F4",
+    "best_fitness": 170.91973083562303,
+    "best_mse": 170.91973083562303,
+    "best_penalty": 0.0,
+    "best_size": 137,
+    "best_depth": 17,
+    "best_generation": 196,
+    "best_expression": "(-4.7972 div (x add sin(((sin(((abs(cos((3.0848 pow cos((3.0848 pow x))))) add sin((1.0 div (x add 1.0)))) div (sin((cos((((1.0 add sin((x div cos(1.0)))) div (abs(1.0) mul 1.0)) sub sin(sin(x)))) mul x)) mul ((cos((sin(1.0) sub sin(cos((3.0848 pow x))))) add sin(x)) mul log(-1.0))))) add sin((2.0 mul abs(1.0)))) div (sin(((1.0 add sin((x div (x mul ((abs(exp(x)) mul (x add log(3.0848))) add ((2.0 pow 0.4866) div (abs((x add 1.0)) mul 1.0))))))) div ((cos((sin(((1.0 add 1.0) div (abs(exp(x)) mul x))) sub sin(sin(x)))) add sin(x)) mul log(-1.0)))) mul (sin(((1.0 add sin((x div cos(1.0)))) div ((1.0 div (x add (x div 1.0))) mul log(-1.0)))) mul log(x)))))))"
+}

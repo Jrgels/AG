@@ -1,0 +1,12 @@
+{
+    "run": 20,
+    "seed": 61,
+    "function_set": "F4",
+    "best_fitness": 96.2015648425558,
+    "best_mse": 96.2015648425558,
+    "best_penalty": 0.0,
+    "best_size": 219,
+    "best_depth": 18,
+    "best_generation": 199,
+    "best_expression": "(((((((x div (-1.0 div x)) add (((((((2.0 sub -4.1981) div x) add (((-2.8328 add exp(x)) add -4.1981) sub ((log(x) sub log(((2.0 sub 2.0) pow 2.0))) pow 1.2902))) mul (1.0 sub ((cos(x) mul (x add x)) mul (log(-3.4558) sub 2.0)))) add -4.1981) add ((exp(2.0) mul abs((cos(-1.0) add log((-1.0 div x))))) sub (sin(((-2.8328 add exp((-2.8328 add exp(x)))) sub ((2.0 sub log(((2.0 sub 2.0) pow 2.0))) pow 1.2902))) add (((-1.0 div 1.0) add (x mul ((x add (x add x)) add x))) sub ((cos((-1.0 add -1.0)) sub ((cos(x) mul (x add x)) mul (log(-3.4558) sub log(exp(2.0))))) pow (exp(2.0) mul abs((cos(-1.0) add log((-1.0 div x)))))))))) sub exp((-1.0 sub x)))) mul (1.0 sub ((cos(x) mul (x add x)) mul (log(-3.4558) sub 2.0)))) add ((x add (x add x)) add x)) sub (log(-3.4558) pow ((x add exp(((2.0 sub 2.0) sub x))) mul abs(((1.0 add exp((1.2902 sub x))) add log(sin((((-1.0 add cos(((-1.0 div (exp(cos(1.0)) add -4.1981)) add (x mul ((x add (x add x)) add x))))) add -4.1981) sub (((x div x) sub log((log(exp(2.0)) sub log(((2.0 sub 2.0) pow 2.0))))) pow x))))))))) div -0.1538) pow (-1.0 div x))"
+}

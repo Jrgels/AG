@@ -1,0 +1,12 @@
+{
+    "run": 29,
+    "seed": 70,
+    "function_set": "F4",
+    "best_fitness": 23.107037924184247,
+    "best_mse": 23.107037924184247,
+    "best_penalty": 0.0,
+    "best_size": 259,
+    "best_depth": 18,
+    "best_generation": 198,
+    "best_expression": "(cos((-1.2469 add ((((abs((((abs(x) add (abs(sin(-1.0)) add abs((2.0 div (1.0 add x))))) add abs((abs(exp(log(exp(2.0784)))) div (sin(1.0) add x)))) add cos((exp((1.0 add 2.0)) add x)))) add sin(exp((abs(exp(log(exp(2.0784)))) div (sin(cos((abs(abs(1.0)) add x))) add x))))) add abs((abs((abs((abs(exp(log(exp(2.0784)))) div (sin(sin(1.0)) add x))) div (sin(1.0) add x))) add (abs(sin((sin(1.0) mul ((exp(log(exp(2.0784))) add 1.0) add (exp(2.0784) sub 1.0))))) add x)))) add cos((2.0784 add x))) add abs((2.0 div ((sin(1.0) add x) add exp(x))))))) add ((-1.2469 add ((((sin(x) div sin(-1.0)) add ((((abs((((1.0 mul (1.0 add log(4.3873))) mul ((1.0 add 2.0784) add cos((abs(abs(1.0)) add x)))) div (sin(exp(2.0)) add (sin(1.0) add x)))) add ((sin(x) div sin(-1.0)) add abs((2.0 div (sin(2.0) add x))))) add abs((abs(exp(log(exp(2.0784)))) div (sin(1.0) add x)))) add cos((abs(2.0) add x))) add log(((abs(((abs(abs(1.0)) add x) div (sin(abs(x)) add ((sin(1.0) add (2.0 div (sin(1.0) add x))) add (1.0 div (-2.4672 mul sin(1.0))))))) add (1.0 add x)) add abs(((sin(sin(abs((sin(2.0784) add x)))) div ((sin(1.0) add (sin(2.0) add (sin(1.0) add x))) add log(4.3873))) div x)))))) add cos((abs(abs(1.0)) add x))) add abs((2.0 div (sin(-3.2904) add x))))) add abs((2.0 div (sin(1.0) add x)))))"
+}

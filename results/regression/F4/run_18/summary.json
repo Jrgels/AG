@@ -1,0 +1,12 @@
+{
+    "run": 18,
+    "seed": 59,
+    "function_set": "F4",
+    "best_fitness": 18.203285562867435,
+    "best_mse": 18.203285562867435,
+    "best_penalty": 0.0,
+    "best_size": 193,
+    "best_depth": 18,
+    "best_generation": 199,
+    "best_expression": "(abs((exp(2.0) div (abs(sin(2.0)) add x))) add abs(abs((((abs(abs(((abs((abs(4.1351) div (1.0 add x))) pow 2.0) div (sqrt((x pow sin((abs(abs(log(1.0))) pow x)))) add x)))) div (abs((-2.807 pow sqrt((x pow 2.0)))) pow sin(sin((log((sin((abs((abs(4.1351) div (log(1.0) add x))) pow 2.0)) sub x)) add cos(exp((abs(sin((x div (2.0 add x)))) mul sin(sin(2.0)))))))))) add ((log((sin((abs(abs(abs((abs(abs(abs(4.1351))) add x)))) pow 2.0)) sub sin((abs(abs(abs(log(1.0)))) pow sin(((exp(2.0) add 2.0) add x)))))) add cos(exp((abs(sin(x)) mul abs((sin(x) pow sin(((exp(2.0) add (-2.807 pow x)) add 1.0)))))))) add ((abs(abs((abs(abs(4.1351)) add x))) add sin(sin(log((sin((abs((x div x)) pow (exp(2.0) div (abs(x) add x)))) sub x))))) pow exp((abs(sin(sqrt((4.1351 pow sin(2.0))))) mul sin(sin(((exp(2.0) add 2.0) add x)))))))) div (abs((x div (1.0 add x))) add (sqrt((x pow sin((abs(abs(log(1.0))) pow sin((exp(2.0) add x)))))) add x))))))"
+}

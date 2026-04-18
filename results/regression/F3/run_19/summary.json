@@ -1,0 +1,12 @@
+{
+    "run": 19,
+    "seed": 60,
+    "function_set": "F3",
+    "best_fitness": 11.692807737542086,
+    "best_mse": 11.692807737542086,
+    "best_penalty": 0.0,
+    "best_size": 103,
+    "best_depth": 18,
+    "best_generation": 177,
+    "best_expression": "abs((1.6723 mul (abs(((log((2.2866 add (1.0 sub (log((2.2866 add ((sin(x) mul 2.2866) div 1.0))) sub sin(-1.0))))) mul ((((log(sin((1.0 sub abs((cos(1.0) div 1.0))))) mul ((sin(abs(abs(sqrt(2.2866)))) add ((1.0 mul 2.2866) div (sin(x) mul 2.0))) div 1.0)) sub (-4.845 add ((abs(abs((1.0 sub x))) div log(abs(abs(abs((cos(1.0) mul x)))))) mul log(log(x))))) add (abs(abs((sin((1.0 sub log(log(x)))) sub x))) div (cos((2.2866 sub (4.7186 mul 1.0))) add (-1.0 mul (sin(x) sub x))))) add (4.7186 mul 1.0))) sub log(x))) div 1.0)))"
+}

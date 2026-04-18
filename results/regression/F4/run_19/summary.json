@@ -1,0 +1,12 @@
+{
+    "run": 19,
+    "seed": 60,
+    "function_set": "F4",
+    "best_fitness": 18.074948468896586,
+    "best_mse": 18.074948468896586,
+    "best_penalty": 0.0,
+    "best_size": 228,
+    "best_depth": 18,
+    "best_generation": 200,
+    "best_expression": "((sqrt(sqrt(abs((((abs(2.0) pow exp((-4.3431 div x))) add (((((abs(sin(abs(((abs(x) sub -0.0839) sub 1.0)))) add sqrt(2.6713)) div exp((-4.3431 div x))) sub 2.0) pow (((((x div -0.3415) add (4.3776 add -2.5801)) div 1.0) div (-1.0 mul x)) div x)) add cos((((((1.0 div (sqrt((x div x)) add (log(-0.111) pow exp(x)))) mul (1.0 mul abs(abs(2.0)))) pow abs(2.0)) sub ((abs(sin(abs(2.0))) add sqrt(2.6713)) div exp((-4.3431 div x)))) pow (-1.4086 mul ((((abs(sin(abs(2.0))) add sqrt(sin(cos(-1.0)))) div exp((x div x))) sub ((sin(-1.0) add sqrt(-1.0)) div exp(((2.0 mul 3.5198) div x)))) pow (((((x div -0.3415) add (4.3776 add -2.5801)) div abs(2.0)) div (-1.0 mul x)) div x))))))) add ((x sub (-4.3431 div (sqrt(abs((((2.6713 add abs(abs(2.0))) add sqrt((2.6713 add -4.3431))) add (((((-4.3431 div x) sub 2.0) div x) sub abs(abs(abs(2.0)))) sub ((2.0 pow x) mul 1.0))))) sub (sqrt(abs(-1.0)) sub -4.3431)))) sub ((((abs(sin(abs(2.0))) add sqrt(x)) div exp((-4.3431 div x))) div (sqrt(abs((((2.6713 add -4.3431) add x) add (-4.3431 sub (((-1.0 add (-4.3431 div x)) pow (-4.3431 div (-4.3431 div 1.0))) mul x))))) sub (sqrt(abs(abs(abs(abs(2.0))))) sub (-4.3431 div x)))) mul 1.0)))))) add (-4.3431 div x)) pow abs(2.0))"
+}

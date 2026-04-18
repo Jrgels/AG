@@ -1,0 +1,12 @@
+{
+    "run": 11,
+    "seed": 52,
+    "function_set": "F2",
+    "best_fitness": 0.0,
+    "best_errors": 0,
+    "best_correct": 8,
+    "best_size": 20,
+    "best_depth": 5,
+    "best_generation": 3,
+    "best_expression": "((B and (0 xor ((not 1) or (not 1)))) or ((not (not (C xor B))) xor (not (A xor 0))))"
+}

@@ -1,0 +1,12 @@
+{
+    "run": 17,
+    "seed": 58,
+    "function_set": "F3",
+    "best_fitness": 19.073725255530835,
+    "best_mse": 19.073725255530835,
+    "best_penalty": 0.0,
+    "best_size": 241,
+    "best_depth": 18,
+    "best_generation": 200,
+    "best_expression": "((((abs(log(x)) sub x) add log(((((2.0 sub -1.0) div cos(abs((abs(sqrt(((2.0 div (abs((-4.2516 add (2.0 add 1.0))) add (x sub 2.0))) add (x sub 2.0)))) add (2.0 sub -1.0))))) add (sin(x) sub ((abs(2.0) add sqrt(((2.0 div (-1.0 sub x)) add (x sub 2.0)))) sub 2.0))) sub (2.0 add abs(log(sqrt(log((x div abs(((-4.2516 add (2.0 add 1.0)) div sin(x)))))))))))) sub (((sqrt(log((abs(sin((x div x))) add x))) add ((1.0 add ((sqrt(log((x div abs(sin(abs((sqrt(log(x)) add x))))))) add ((sqrt(2.0) add ((sqrt(sin(log(sqrt(log(x))))) add ((1.0 add (2.0 sub -1.0)) add (x sub sin(x)))) sub sqrt((abs(-1.0) add x)))) add -1.0)) sub (sin(sin(x)) sub ((abs(sin(x)) add (log((abs(sin((2.0 div -1.0))) div 2.0)) sub sin(x))) sub 2.0)))) add ((((-4.2516 add (2.0 add 1.0)) div sin(x)) add ((1.0 add (2.0 sub sin(x))) add -1.0)) sub (sqrt((1.0 add (x sub 2.0))) div (2.0 sub (sin(((2.0 div ((x mul (2.0 add abs(sin(x)))) mul sqrt(2.0))) mul 2.0)) sub ((abs(sin(1.0)) add (log((abs(sin(x)) div 2.0)) sub sin(sin(log(x))))) sub 2.0))))))) sub 2.0) div log(log(2.0)))) div ((sin(sin((-1.3584 mul 2.0))) sub sin(log(x))) mul (sqrt(2.0) sub (abs(sqrt((abs(sqrt(sqrt(-1.0))) add x))) sub (2.0 div -1.0)))))"
+}

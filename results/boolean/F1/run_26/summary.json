@@ -1,0 +1,12 @@
+{
+    "run": 26,
+    "seed": 67,
+    "function_set": "F1",
+    "best_fitness": 0.0,
+    "best_errors": 0,
+    "best_correct": 8,
+    "best_size": 373,
+    "best_depth": 15,
+    "best_generation": 198,
+    "best_expression": "(((((((not (0 or A)) and ((C and B) or (0 and (C and 1)))) or (not ((((C or (((not A) and (C and A)) and ((not (1 or (not B))) and C))) or 1) or 0) or (not C)))) or ((C and (0 and (((C and (0 and (C or (not ((0 and 0) or (not C)))))) and B) or (B and A)))) and C)) and (B or (((C and (((B and 1) or ((C or (B or C)) or (((not 1) and (A or 1)) or ((C and B) or ((1 and (A or C)) and B))))) and C)) or C) or (0 or C)))) or ((((not ((C and C) and (not ((0 and ((not A) and (not B))) and (not A))))) and ((B and B) or (((((not 1) and ((not 1) or B)) and 0) or B) and (C and (not (A or (not ((C or (B or C)) or C)))))))) or (not ((B and C) or (not C)))) and (((not (((not (not ((0 or (B or C)) or (0 and 1)))) and (B or (B or C))) and ((C and (((not 1) or (not 0)) or 1)) or (0 and ((B and (not (C and 1))) and 0))))) and ((C and (0 and ((1 and C) or (((B and ((1 or C) or (A and 1))) and A) or B)))) and (((((((not 1) and 0) or (not (not 1))) and A) and 0) or 1) or A))) or A))) or (((not A) or ((((((not ((1 or 0) or (1 or (1 and (1 or C))))) or 1) and B) and (not A)) or (((((not 1) and C) and (A or (C or C))) and (((B or A) and B) or 1)) and (A or B))) or (((0 or 0) and (0 and ((((B and C) and ((((A or C) and C) and B) or ((1 or C) or C))) and C) or (B and A)))) and C))) and (not ((C or (B or (((not ((not B) or A)) and (((C and (0 and (C or (C or (A and A))))) and B) or (A and ((not (not (A and C))) or C)))) or (not (((C and B) or ((0 and (C or C)) or 1)) or (not C)))))) or A))))"
+}

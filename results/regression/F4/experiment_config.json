@@ -1,0 +1,47 @@
+{
+    "config": {
+        "problem": "regression",
+        "function_set": "F4",
+        "population_size": 200,
+        "generations": 200,
+        "max_init_depth": 5,
+        "max_tree_depth": 18,
+        "crossover_prob": 0.8,
+        "mutation_prob": 0.1,
+        "elitism": 1,
+        "tournament_size": 3,
+        "runs": 30,
+        "seed": 42,
+        "data_path": "data/RegSymb_v1.csv",
+        "output_dir": "results/regression",
+        "size_penalty_lambda": 0.0
+    },
+    "problem_description": {
+        "data_path": "data/RegSymb_v1.csv",
+        "function_set_name": "F4",
+        "function_set": [
+            "add",
+            "sub",
+            "mul",
+            "div",
+            "sin",
+            "cos",
+            "abs",
+            "sqrt",
+            "log",
+            "exp",
+            "pow"
+        ],
+        "terminals": [
+            "x",
+            -1.0,
+            1.0,
+            2.0,
+            "R"
+        ],
+        "input_column": "x",
+        "target_column": "y=f(x)",
+        "num_cases": 18,
+        "size_penalty_lambda": 0.0
+    }
+}

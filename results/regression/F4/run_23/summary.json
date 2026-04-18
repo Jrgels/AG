@@ -1,0 +1,12 @@
+{
+    "run": 23,
+    "seed": 64,
+    "function_set": "F4",
+    "best_fitness": 14.949322630032523,
+    "best_mse": 14.949322630032523,
+    "best_penalty": 0.0,
+    "best_size": 315,
+    "best_depth": 18,
+    "best_generation": 195,
+    "best_expression": "((((((cos((cos(log(log(log(log((x div 2.3353)))))) add (exp(cos(x)) add abs((2.0 sub log((abs(log((cos(log(1.0)) add x))) add log((abs((log(x) add (x div 2.3353))) div log((abs(x) mul log(1.0)))))))))))) add 2.0) add (((((cos((cos(cos(log(x))) add x)) sub log(log(exp(((abs((1.0 add (x div x))) div log(log(x))) sub abs(1.0)))))) add abs((sqrt((-1.0 sub abs(1.0))) sub log((2.0 add x))))) sub -1.0) sub log((cos(log(x)) add x))) sub log(log(log(abs(log(cos(log(abs(x)))))))))) sub log((((sqrt((cos((cos(cos(log(x))) add x)) sub log(log(exp(((abs((1.0 add (x div 2.3353))) div log((abs(4.4593) mul log(1.0)))) sub abs(1.0))))))) add log(1.0)) sub log(abs(log(abs(x))))) mul abs(((exp(((abs((2.0 add (x div 2.3353))) div log((2.0 mul log(1.0)))) sub abs(1.0))) mul log(log(((cos(abs(1.0)) sub log(log(exp(1.0)))) add x)))) sub ((exp(cos(log(log((cos(log(x)) add x))))) add (exp(1.0) mul 1.0)) sub x)))))) sub log((cos(log(abs(x))) add x))) add (abs(1.0) mul (sin((sqrt(sqrt(((exp(cos(1.0)) add abs((cos(log(abs(x))) add x))) sub -1.0))) mul abs(((exp((-1.0 sub abs(1.0))) mul 1.0) sub ((exp(2.0) add (exp(1.0) mul 1.0)) sub x))))) add (((abs(log(abs(log((cos(log(abs((cos(log(x)) add x)))) add x))))) add (2.0 sub log((cos(log(abs(abs(x)))) add x)))) add (2.0 sub log((cos(log(abs(x))) add x)))) sub log((sqrt(((sqrt((cos((cos(log(abs(x))) add x)) sub log(abs(log(cos(log(abs(x)))))))) add log(cos(log(1.0)))) sub log(abs(log(x))))) mul abs(log((cos(log(1.0)) add x))))))))) add (4.6482 sub log((cos(log(1.0)) add x))))"
+}

@@ -1,0 +1,42 @@
+{
+    "config": {
+        "problem": "boolean",
+        "function_set": "F2",
+        "population_size": 200,
+        "generations": 200,
+        "max_init_depth": 5,
+        "max_tree_depth": 15,
+        "crossover_prob": 0.8,
+        "mutation_prob": 0.1,
+        "elitism": 1,
+        "tournament_size": 3,
+        "runs": 30,
+        "seed": 42,
+        "data_path": "data/TablaParidad.csv",
+        "output_dir": "results/boolean"
+    },
+    "problem_description": {
+        "data_path": "data/TablaParidad.csv",
+        "function_set_name": "F2",
+        "function_set": [
+            "and",
+            "or",
+            "not",
+            "xor"
+        ],
+        "terminals": [
+            "A",
+            "B",
+            "C",
+            0,
+            1
+        ],
+        "input_columns": [
+            "A",
+            "B",
+            "C"
+        ],
+        "target_column": "S",
+        "num_cases": 8
+    }
+}

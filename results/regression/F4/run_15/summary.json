@@ -1,0 +1,12 @@
+{
+    "run": 15,
+    "seed": 56,
+    "function_set": "F4",
+    "best_fitness": 8.574077067691356,
+    "best_mse": 8.574077067691356,
+    "best_penalty": 0.0,
+    "best_size": 417,
+    "best_depth": 18,
+    "best_generation": 198,
+    "best_expression": "((((4.6603 add cos((sin(((((1.0 add 1.0) sub cos(((1.0 add 1.0) sub (x div sin(-4.2011))))) sub ((4.6603 add ((2.0 add (1.0 add 1.0)) sub ((sqrt(-1.0) mul (((cos(-3.2618) mul exp(x)) mul 2.0) div x)) sub 2.0))) div ((2.0 pow sin((abs(abs(-1.7713)) pow sin(-3.6305)))) sub exp(exp(x))))) div cos(((1.0 add 1.0) sub ((sqrt(-1.0) mul cos((((0.8718 pow sin(sin(-4.2011))) add 1.0) sub (x div 1.0)))) sub -1.0))))) mul x))) div ((abs(-1.7713) pow sin((abs(-1.7713) pow sin(((((cos(-3.2618) mul ((1.0 add 1.0) pow 2.0)) mul 1.0) div x) sub ((-1.3745 sub 4.5015) div cos((((-1.0 mul exp(2.0)) add (0.8718 pow sin(sin(-4.2011)))) div (sin(x) div -1.0))))))))) sub exp(exp(x)))) div ((abs(-1.7713) pow sin(1.0)) sub exp(exp(x)))) add (((((((1.0 sub cos((((sqrt(-1.0) mul ((x mul 2.0) div x)) sub exp(exp(x))) sub (x div 1.0)))) sub ((4.6603 add ((1.0 add (1.0 add 1.0)) sub ((sqrt(abs(-1.7713)) mul ((((-1.0 div abs(0.8992)) mul (1.8111 pow 2.0)) mul 2.0) div x)) sub 2.0))) div ((2.0 pow sin(((abs(-1.7713) pow sin((abs(-1.7713) pow sin(1.0)))) pow sin(-3.6305)))) sub exp(exp(x))))) add cos((((-4.2011 pow exp(exp(x))) add sin(sin(abs(cos((x div ((abs(0.8718) pow (cos(-3.2618) add 1.0)) sub exp(exp(x))))))))) sub (x div 1.0)))) sub (1.0 div 1.0)) sub ((sqrt(((4.6603 add ((2.0 add (1.0 add 1.0)) sub ((sqrt(-1.0) mul (((cos(-3.2618) mul (1.8111 pow 2.0)) mul 2.0) div x)) sub 2.0))) div ((abs(-1.7713) pow sin((abs(x) pow sin(1.0)))) sub exp(exp(x))))) mul cos(((1.0 add 1.0) sub (x div 1.0)))) sub -1.0)) add (abs((-1.0 div cos(((exp(x) add sin(1.0)) sub ((1.0 mul cos(((1.0 add (0.8718 pow sin(sin(-4.2011)))) sub (x div 1.0)))) sub -1.0))))) pow sin(sqrt((1.0 mul (sin((((sqrt(-1.0) mul (((cos(-3.2618) mul (x pow 2.0)) mul (1.0 add (exp((x sub -1.0)) pow abs(1.0)))) div (4.6603 add (exp(x) sub exp(exp(x)))))) sub 2.0) add 1.0)) pow (cos((x div ((abs(0.8718) pow (1.0 add 1.0)) sub exp(exp(x))))) sub -1.7713))))))) add cos(((abs((sqrt(abs(-1.7713)) mul ((((-1.0 div abs(0.8992)) mul (1.8111 pow 2.0)) mul 2.0) div x))) pow sin((abs(-1.7713) pow sin(((((cos(-3.2618) mul ((1.0 add 1.0) pow 2.0)) mul exp((1.8111 pow 2.0))) div x) sub ((-1.3745 sub 4.5015) div cos(x))))))) sub exp(exp(x))))))"
+}
